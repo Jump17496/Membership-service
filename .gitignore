@@ -1,0 +1,76 @@
+# Configuration files with sensitive data
+src/config/config.yaml
+*.yaml
+*.yml
+!**/example*.yaml
+!**/example*.yml
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+*.env
+
+# Go build artifacts
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+bin/
+dist/
+
+# Go workspace files
+go.work
+go.work.sum
+
+# Dependency directories
+vendor/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+
+# Log files
+*.log
+logs/
+*.log.*
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Test coverage
+coverage.txt
+coverage.html
+*.coverprofile
+coverage.out
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Swagger generated files (if any)
+swagger.json
+swagger.yaml
+
+# Air (live reload) files
+tmp/
+
+# Compiled binaries
+kbao-membership-service
+main
