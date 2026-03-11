@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"reflect"
 
-	"repo.blockfint.com/kbao/kbao-membership-service/custom_error"
+	"membership-service/custom_error"
 )
 
 func JsonUnmarshal(body []byte, dst any) ([]custom_error.FieldError, error) {

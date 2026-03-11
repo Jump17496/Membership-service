@@ -72,5 +72,5 @@ swagger.yaml
 tmp/
 
 # Compiled binaries
-kbao-membership-service
+membership-service
 main

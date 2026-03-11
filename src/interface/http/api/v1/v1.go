@@ -2,7 +2,7 @@ package v1
 
 import (
 	"github.com/gin-gonic/gin"
-	walletRoute "repo.blockfint.com/kbao/kbao-membership-service/interface/http/api/v1/wallet"
+	walletRoute "membership-service/interface/http/api/v1/wallet"
 )
 
 const (

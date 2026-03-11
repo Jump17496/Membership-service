@@ -8,7 +8,7 @@ import (
 	"github.com/go-redis/redis/v9"
 	"github.com/spf13/viper"
 
-	"repo.blockfint.com/kbao/kbao-membership-service/logger"
+	"membership-service/logger"
 )
 
 var RedisPool *redis.Client

@@ -4,8 +4,8 @@ import (
 	"context"
 	"fmt"
 
-	"repo.blockfint.com/kbao/kbao-membership-service/custom_error"
-	walletDto "repo.blockfint.com/kbao/kbao-membership-service/dto/wallet"
+	"membership-service/custom_error"
+	walletDto "membership-service/dto/wallet"
 )
 
 func (s *Service) BurnPoint(ctx context.Context, request walletDto.BurnPointRequest) (*walletDto.BurnPointResponse, error) {

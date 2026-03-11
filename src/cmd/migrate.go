@@ -2,9 +2,9 @@ package cmd
 
 import (
 	"github.com/spf13/cobra"
-	"repo.blockfint.com/kbao/kbao-membership-service/database/postgresql"
-	"repo.blockfint.com/kbao/kbao-membership-service/database/postgresql/migration"
-	"repo.blockfint.com/kbao/kbao-membership-service/logger"
+	"membership-service/database/postgresql"
+	"membership-service/database/postgresql/migration"
+	"membership-service/logger"
 )
 
 var forceMigrate bool = false

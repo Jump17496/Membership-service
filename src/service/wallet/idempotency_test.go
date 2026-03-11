@@ -6,7 +6,7 @@ import (
 	"testing"
 
 	"github.com/stretchr/testify/assert"
-	"repo.blockfint.com/kbao/kbao-membership-service/logger"
+	"membership-service/logger"
 )
 
 func TestService_Idempotency_Structure(t *testing.T) {

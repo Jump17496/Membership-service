@@ -2,7 +2,7 @@ package cmd
 
 import (
 	"github.com/spf13/cobra"
-	"repo.blockfint.com/kbao/kbao-membership-service/logger"
+	"membership-service/logger"
 )
 
 var MembershipServiceCmd = &cobra.Command{

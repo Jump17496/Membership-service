@@ -8,8 +8,8 @@ import (
 	"github.com/google/uuid"
 	"go.uber.org/zap"
 
-	"repo.blockfint.com/kbao/kbao-membership-service/global_variable"
-	"repo.blockfint.com/kbao/kbao-membership-service/logger"
+	"membership-service/global_variable"
+	"membership-service/logger"
 )
 
 func Logger() gin.HandlerFunc {

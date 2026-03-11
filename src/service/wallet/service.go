@@ -3,8 +3,8 @@ package wallet
 import (
 	"go.uber.org/zap"
 
-	"repo.blockfint.com/kbao/kbao-membership-service/logger"
-	walletRepo "repo.blockfint.com/kbao/kbao-membership-service/repository/wallet"
+	"membership-service/logger"
+	walletRepo "membership-service/repository/wallet"
 )
 
 type Service struct {

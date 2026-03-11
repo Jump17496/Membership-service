@@ -5,7 +5,7 @@ import (
 	"errors"
 
 	"github.com/jackc/pgx/v5"
-	"repo.blockfint.com/kbao/kbao-membership-service/custom_error"
+	"membership-service/custom_error"
 )
 
 func (r Repository) GetCustomerByID(ctx context.Context, customerID string) (int64, error) {

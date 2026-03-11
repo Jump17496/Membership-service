@@ -7,9 +7,9 @@ import (
 
 	"github.com/gin-gonic/gin"
 	"go.uber.org/zap"
-	"repo.blockfint.com/kbao/kbao-membership-service/database/postgresql"
-	"repo.blockfint.com/kbao/kbao-membership-service/database/redis"
-	"repo.blockfint.com/kbao/kbao-membership-service/global_variable"
+	"membership-service/database/postgresql"
+	"membership-service/database/redis"
+	"membership-service/global_variable"
 )
 
 func Healthz(context *gin.Context) {

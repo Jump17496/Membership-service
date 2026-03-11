@@ -1,12 +1,12 @@
 package main
 
 import (
-	"repo.blockfint.com/kbao/kbao-membership-service/cmd"
-	_ "repo.blockfint.com/kbao/kbao-membership-service/docs"
+	"membership-service/cmd"
+	_ "membership-service/docs"
 )
 
 // @BasePath /api/v1
-// @Title API Spec KBAO Membership Service
+// @Title API Spec Membership Service
 // @Version 1.0.0
 // @securityDefinitions.apikey Bearer
 // @in header

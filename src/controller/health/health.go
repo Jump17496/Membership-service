@@ -5,7 +5,7 @@ import (
 
 	"github.com/gin-gonic/gin"
 	"go.uber.org/zap"
-	"repo.blockfint.com/kbao/kbao-membership-service/global_variable"
+	"membership-service/global_variable"
 )
 
 func WorkerHealthCheck(c *gin.Context) {

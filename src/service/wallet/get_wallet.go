@@ -3,7 +3,7 @@ package wallet
 import (
 	"context"
 
-	walletDto "repo.blockfint.com/kbao/kbao-membership-service/dto/wallet"
+	walletDto "membership-service/dto/wallet"
 )
 
 func (s *Service) GetWallet(ctx context.Context, customerID string) (*walletDto.GetWalletResponse, error) {

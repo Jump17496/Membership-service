@@ -5,8 +5,9 @@ import (
 	"encoding/json"
 	"testing"
 
+	"membership-service/logger"
+
 	"github.com/stretchr/testify/assert"
-	"repo.blockfint.com/kbao/kbao-membership-service/logger"
 )
 
 func TestService_LogTransaction_Structure(t *testing.T) {

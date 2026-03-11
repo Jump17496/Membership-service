@@ -4,7 +4,7 @@ import (
 	"net/http"
 
 	"github.com/gin-gonic/gin"
-	"repo.blockfint.com/kbao/kbao-membership-service/global_variable"
+	"membership-service/global_variable"
 )
 
 func Ping(c *gin.Context) {

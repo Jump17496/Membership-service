@@ -10,8 +10,8 @@ import (
 	"github.com/pkg/errors"
 	"github.com/spf13/viper"
 
-	"repo.blockfint.com/kbao/kbao-membership-service/global_variable"
-	"repo.blockfint.com/kbao/kbao-membership-service/logger"
+	"membership-service/global_variable"
+	"membership-service/logger"
 )
 
 var migrationTable = "migrations"

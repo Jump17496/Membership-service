@@ -4,7 +4,7 @@ import (
 	"context"
 	"fmt"
 
-	walletDto "repo.blockfint.com/kbao/kbao-membership-service/dto/wallet"
+	walletDto "membership-service/dto/wallet"
 )
 
 func (s *Service) EarnPoint(ctx context.Context, request walletDto.EarnPointRequest) (*walletDto.EarnPointResponse, error) {

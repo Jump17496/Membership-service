@@ -5,8 +5,8 @@ import (
 
 	"github.com/shopspring/decimal"
 	"github.com/stretchr/testify/assert"
-	walletDto "repo.blockfint.com/kbao/kbao-membership-service/dto/wallet"
-	"repo.blockfint.com/kbao/kbao-membership-service/logger"
+	walletDto "membership-service/dto/wallet"
+	"membership-service/logger"
 )
 
 func TestService_EarnPoint_Structure(t *testing.T) {

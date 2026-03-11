@@ -6,7 +6,7 @@ import (
 
 	"github.com/jackc/pgx/v5"
 	"github.com/shopspring/decimal"
-	"repo.blockfint.com/kbao/kbao-membership-service/custom_error"
+	"membership-service/custom_error"
 )
 
 func (r Repository) GetExchangeRate(ctx context.Context, fromPointID int64, toPointID int64) (decimal.Decimal, error) {

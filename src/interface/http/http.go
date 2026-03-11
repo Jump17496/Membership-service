@@ -8,10 +8,10 @@ import (
 	"github.com/spf13/viper"
 	swaggerFiles "github.com/swaggo/files"
 	ginSwagger "github.com/swaggo/gin-swagger"
-	"repo.blockfint.com/kbao/kbao-membership-service/controller/health"
-	"repo.blockfint.com/kbao/kbao-membership-service/interface/http/api"
-	"repo.blockfint.com/kbao/kbao-membership-service/logger"
-	"repo.blockfint.com/kbao/kbao-membership-service/util/otel"
+	"membership-service/controller/health"
+	"membership-service/interface/http/api"
+	"membership-service/logger"
+	"membership-service/util/otel"
 )
 
 const (

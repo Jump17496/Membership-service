@@ -6,7 +6,7 @@ import (
 	"net/http"
 	"strings"
 
-	commonDto "repo.blockfint.com/kbao/kbao-membership-service/dto/common"
+	commonDto "membership-service/dto/common"
 )
 
 const errorCodeBase = 0

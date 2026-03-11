@@ -12,7 +12,7 @@ import (
 	"github.com/jackc/pgx/v5/pgxpool"
 	"github.com/spf13/viper"
 
-	"repo.blockfint.com/kbao/kbao-membership-service/logger"
+	"membership-service/logger"
 )
 
 var DatabasePool *pgxpool.Pool

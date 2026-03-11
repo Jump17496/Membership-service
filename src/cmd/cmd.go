@@ -11,12 +11,12 @@ import (
 
 	"github.com/shopspring/decimal"
 	"github.com/spf13/viper"
-	"repo.blockfint.com/kbao/kbao-membership-service/database/postgresql"
-	"repo.blockfint.com/kbao/kbao-membership-service/database/redis"
-	"repo.blockfint.com/kbao/kbao-membership-service/global_variable"
-	"repo.blockfint.com/kbao/kbao-membership-service/interface/http"
-	"repo.blockfint.com/kbao/kbao-membership-service/logger"
-	"repo.blockfint.com/kbao/kbao-membership-service/util/otel"
+	"membership-service/database/postgresql"
+	"membership-service/database/redis"
+	"membership-service/global_variable"
+	"membership-service/interface/http"
+	"membership-service/logger"
+	"membership-service/util/otel"
 )
 
 // Global Variable

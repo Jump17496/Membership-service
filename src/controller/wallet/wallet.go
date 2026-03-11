@@ -4,16 +4,17 @@ import (
 	"encoding/json"
 	"net/http"
 
+	walletDto "membership-service/dto/wallet"
+	"membership-service/global_variable"
+	"membership-service/service/wallet"
+	"membership-service/util"
+
 	"github.com/gin-gonic/gin"
 	"github.com/gin-gonic/gin/binding"
 	"go.uber.org/zap"
-	walletDto "repo.blockfint.com/kbao/kbao-membership-service/dto/wallet"
-	"repo.blockfint.com/kbao/kbao-membership-service/global_variable"
-	"repo.blockfint.com/kbao/kbao-membership-service/service/wallet"
-	"repo.blockfint.com/kbao/kbao-membership-service/util"
 
-	custom_error "repo.blockfint.com/kbao/kbao-membership-service/custom_error"
-	commonDto "repo.blockfint.com/kbao/kbao-membership-service/dto/common"
+	custom_error "membership-service/custom_error"
+	commonDto "membership-service/dto/common"
 )
 
 // @Summary Get Wallet

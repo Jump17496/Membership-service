@@ -8,8 +8,8 @@ import (
 	"github.com/shopspring/decimal"
 	"go.uber.org/zap"
 
-	"repo.blockfint.com/kbao/kbao-membership-service/database/postgresql"
-	"repo.blockfint.com/kbao/kbao-membership-service/logger"
+	"membership-service/database/postgresql"
+	"membership-service/logger"
 )
 
 type BalanceInfo struct {

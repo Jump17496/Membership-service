@@ -4,7 +4,7 @@ import (
 	"os"
 	"testing"
 
-	"repo.blockfint.com/kbao/kbao-membership-service/logger"
+	"membership-service/logger"
 )
 
 func TestMain(m *testing.M) {

@@ -2,7 +2,7 @@ package wallet
 
 import (
 	"github.com/gin-gonic/gin"
-	controller "repo.blockfint.com/kbao/kbao-membership-service/controller/wallet"
+	controller "membership-service/controller/wallet"
 )
 
 const (

@@ -2,7 +2,7 @@ package controller
 
 import (
 	"go.uber.org/zap"
-	"repo.blockfint.com/kbao/kbao-membership-service/logger"
+	"membership-service/logger"
 )
 
 type Controller struct {

@@ -1,4 +1,4 @@
-# KBAO Membership Service
+#Membership Service
 
 A wallet and loyalty system REST API service built with Go, following clean architecture principles with clear separation between HTTP, Controller, Service, and Repository layers.
 
@@ -74,7 +74,7 @@ The service uses the following tables:
 
 ```sh
 git clone <repository-url>
-cd kbao-membership-service
+cd membership-service
 ```
 
 ### 2. Install Dependencies

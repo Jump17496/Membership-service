@@ -1,4 +1,4 @@
-module repo.blockfint.com/kbao/kbao-membership-service
+module membership-service
 
 go 1.24.0
 
